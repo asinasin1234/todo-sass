@@ -1,0 +1,40 @@
+.edit-input {
+  flex: 1;
+  padding: 8px;
+  margin-right: 8px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+
+  &:focus {
+    border-color: #6c63ff;
+    outline: none;
+  }
+}
+
+.save-btn {
+  background: #28a745;
+  border: none;
+  padding: 6px 12px;
+  margin-right: 5px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+
+  &:hover {
+    background: #218838;
+  }
+}
+
+.cancel-btn {
+  background: #6c757d;
+  border: none;
+  padding: 6px 12px;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+
+  &:hover {
+    background: #5a6268;
+  }
+}
